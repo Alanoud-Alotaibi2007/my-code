@@ -1,0 +1,204 @@
+/* استيراد الخطوط: تجول للنصوص وأميري لكلمة شعفة */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&family=Amiri:ital,wght@0,700;1,700&display=swap');
+
+:root {
+    --shaefa-maroon: #6C282E; /* العنابي الرسمي */
+    --shaefa-beige: #f3e5d8;  /* البيج الكريمي */
+    --shaefa-dark: #2d0a0c;   /* البني الداكن للنصوص */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background: linear-gradient(180deg, var(--shaefa-beige) 0%, #e8d5c4 100%);
+    background-attachment: fixed;
+    color: var(--shaefa-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* الهيدر (الشريط العلوي) */
+.top-bar {
+    background: var(--shaefa-maroon);
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.main-nav a {
+    color: var(--shaefa-beige);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+}
+
+.logo img {
+    height: 90px;
+}
+
+/* قسم الترحيب (Hero) */
+.hero {
+    background: linear-gradient(135deg, var(--shaefa-maroon) 0%, #3d0f12 100%);
+    color: var(--shaefa-beige);
+    padding: 100px 5%;
+    position: relative; /* ضروري لتموضع كلمة شعفة */
+    text-align: right;
+    border-bottom: 10px solid #4a1216;
+}
+
+/* كلمة شعفة الكبيرة (أعلى، يمين، تحت الكلام) */
+.hero-brand h2 {
+    font-family: 'Amiri', serif !important;
+    font-size: 15rem; /* حجم كبير جداً وفخم */
+    color: var(--shaefa-beige);
+    opacity: 0.08; /* شفافية خفيفة جداً عشان ما تغطي الكلام */
+    position: absolute;
+    top: -20px;
+    right: 20px;
+    z-index: 0; /* خلف العناصر الأخرى */
+    pointer-events: none;
+}
+
+.hero-inner {
+    position: relative;
+    z-index: 1; /* فوق كلمة شعفة الشفافة */
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.eyebrow-large {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    display: block;
+    color: #d4af37; /* لون ذهبي بسيط للتمييز */
+}
+
+/* الأزرار */
+.btn {
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn.primary {
+    background: var(--shaefa-beige);
+    color: var(--shaefa-maroon);
+}
+
+.btn.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.btn.ghost {
+    border: 2px solid var(--shaefa-beige);
+    color: var(--shaefa-beige);
+    margin-right: 15px;
+}
+
+/* كروت الأهداف وتجربة الزائر */
+.section-card {
+    background: #ffffff;
+    margin: 50px auto;
+    padding: 50px;
+    max-width: 1100px;
+    border-radius: 30px;
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.05);
+    border: none;
+}
+
+.section-card h2 {
+    color: var(--shaefa-maroon);
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+/* كروت الأهداف الملونة (اللي تحمس) */
+.goal-item {
+    background: linear-gradient(145deg, var(--shaefa-maroon), #6C282E);
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    transition: 0.4s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.goal-item:hover {
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* كروت تجربة الزائر */
+.visitor-card {
+    background: #fdfaf7;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.visitor-card:hover {
+    border-color: var(--shaefa-maroon);
+    box-shadow: 0 15px 30px rgba(92, 24, 29, 0.1);
+}
+
+.visitor-card h3 {
+    color: var(--shaefa-maroon);
+    margin: 15px 0;
+}
+
+/* العداد التنازلي */
+#countdown-timer {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px 25px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border: 1px border solid rgba(255,255,255,0.2);
+}
+
+/* الفوتر */
+.site-footer {
+    background: var(--shaefa-maroon);
+    color: var(--shaefa-beige);
+    padding: 40px;
+    margin-top: 100px;
+}
+
+/* تجاوب الشاشات */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .hero-brand h2 { font-size: 8rem; }
+    .feature-grid { grid-template-columns: 1fr !important; }
+}
